@@ -1,0 +1,63 @@
+header, nav, main, footer { display: block; }
+/*css is composed of a selector, a property and a value*/
+
+body { background-color: #F0FFFF;
+       font-family: Verdana, Arial, sans-serif;
+}
+/*css wrappers are implemented using a div element, it's a foundational element for structuring and styling web page layouts*/
+#wrapper { width: 960px;
+           margin: auto;
+		   background-color: #F4E8BC;
+		   /*color is a hexadecimal value summoned by the pound sign.*/
+		   color: #000035;
+		   box-shadow: 5px 5px 5px #000000;
+}
+
+h1 { background-image: url(images/logo.gif);
+     background-repeat: no-repeat;
+     background-color: #F4E8BC;
+	 height: 110px;
+	 font-family: Geometric, "Agency FB", sans-serif;
+	 /*font families are interesting, specifying characteristics of the design to summon the font*/
+	 font-size: 4.5em;
+     padding-left: 220px;
+	 padding-top: 20px;
+	 text-shadow: 3px 3px 3px #90745D;
+	 margin-bottom: 0;
+}
+nav { padding-top: 10px;
+      float: left;
+      width: 200px; 
+}
+/*padding is specific to where you want text or an image, padding-top sets it to the top,and is respective of 4 directions.*/
+nav ul { list-style-type: none; 
+       padding-left: 20px;
+	 }
+nav li { padding-bottom: 5px;
+       font-weight: bold;
+}
+nav a { text-decoration: none; }
+nav a:link { color: #330000; }
+nav a:visited{ color: #90745D; }
+nav a:hover { color: #3F4632; }
+
+
+main { background-color: #F0FFFF;
+          margin-left: 200px;
+		  /*There's an invisible margin to the left, as margin specifies that factor*/
+          padding: 1px 20px 20px 20px;   
+		  min-height: 300px;
+}
+main img { float: right;
+              padding: 15px;
+}
+
+footer { background-color: #FFFFCC;
+       margin-left: 200px;
+       padding: 20px;
+       text-align: center;
+	   font-size: small;
+	   font-style: italic;
+}
+/*The footer element in css styles the HTML footer, informing it's position and appearane on the page*/
+	  
